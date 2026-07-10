@@ -1,6 +1,6 @@
 # 🛒 E-Commerce Big Data Analytics with PySpark & SQL
 
-### 📊 End-to-End Big Data Pipeline & Insights Project
+### 📊 End-to-End Big Data Pipeline & Insights Project   
 
 This project demonstrates **production-scale data analytics** using **PySpark** and **Spark SQL** on an **E-Commerce Events History** dataset with **885,000+ records**.  
 It simulates a **real-world data engineering & analytics workflow** — from **data ingestion**, **cleaning**, **pipeline creation**, **SQL analysis**, and **visual insights** to **business recommendations**.
